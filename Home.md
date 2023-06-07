@@ -1,7 +1,7 @@
 # Welcome!
 > This is the main Wiki page for our application.  
 > Developed for the **Database Administration subject**.
-> The project code is in the `WebApplication` folder.  
+> The project code is in the [`WebApplication`](https://github.com/IoriKimura/AdminDB/tree/main/WebApplication) folder.  
 
 1. API Documentation
     
